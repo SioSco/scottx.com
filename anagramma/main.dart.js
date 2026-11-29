@@ -31145,7 +31145,7 @@ a3q(a,b){return A.bac(a,b)},
 bac(a,b){var s=0,r=A.p(t.N),q,p,o,n
 var $async$a3q=A.l(function(c,d){if(c===1)return A.m(d,r)
 for(;;)switch(s){case 0:p=$.zc
-o=A.bbb(p.u7(a),"20261129.7a141d2")
+o=A.bbb(p.u7(a),"20261129.f125ed8")
 s=3
 return A.f(A.eT(v.G.window.fetch(o),t.m),$async$a3q)
 case 3:n=d
@@ -52208,7 +52208,7 @@ break A}s=l
 break A}r=j===B.pX
 q=j===B.pV||j===B.pW
 p=t.p
-o=A.a([A.a4("Anagramma 0.9.0 ("+B.c.om("20261129.7a141d2",".","\xb7")+")",l,l,l,l,l,B.v,l,l,l)],p)
+o=A.a([A.a4("Anagramma 0.9.0 ("+B.c.om("20261129.f125ed8",".","\xb7")+")",l,l,l,l,l,B.v,l,l,l)],p)
 if(s!=null)o.push(A.a4(s,l,l,l,l,l,B.bQ,l,l,l))
 s=A.c2(A.ba(o,B.N,l,B.k,B.l),1)
 o=r?B.o5:B.ki
@@ -52219,7 +52219,7 @@ return A.bk(A.a([s,new A.iW(!0,o,n,m,B.aeM)],p),B.n,l,B.k,B.l)}}
 A.U5.prototype={
 C(a){var s=null,r=A.a([B.a39,B.aV],t.p)
 if($.dm().x.zE("supported"))r.push(B.agW)
-else r.push(A.a4("Anagramma 0.9.0 ("+B.c.om("20261129.7a141d2",".","\xb7")+")",s,s,s,s,s,B.v,s,s,s))
+else r.push(A.a4("Anagramma 0.9.0 ("+B.c.om("20261129.f125ed8",".","\xb7")+")",s,s,s,s,s,B.v,s,s,s))
 r.push(B.aV)
 r.push(A.a4("Word lists from SCOWL by Kevin Atkinson. Definitions from WordNet 3.0, Copyright 2006 by Princeton University.",s,s,s,s,s,B.bQ,s,s,s))
 r.push(B.bC)
@@ -54927,7 +54927,7 @@ try{if(!$.dm().x.zE("supported"))return B.Gx}catch(s){return B.Gx}if(p.cx)return
 if(p.fr)return B.pV
 r=p.dy
 q=r==null
-if(!q&&r!=="20261129.7a141d2")return B.pW
+if(!q&&r!=="20261129.f125ed8")return B.pW
 if(p.fx)return B.Gz
 return q?B.ach:B.Gy},
 arC(){var s,r,q=this,p={}
