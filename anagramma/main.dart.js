@@ -31145,7 +31145,7 @@ a3q(a,b){return A.bac(a,b)},
 bac(a,b){var s=0,r=A.p(t.N),q,p,o,n
 var $async$a3q=A.l(function(c,d){if(c===1)return A.m(d,r)
 for(;;)switch(s){case 0:p=$.zc
-o=A.bbb(p.u7(a),"20261129.f125ed8")
+o=A.bbb(p.u7(a),"20261129.5a9608f")
 s=3
 return A.f(A.eT(v.G.window.fetch(o),t.m),$async$a3q)
 case 3:n=d
@@ -52208,7 +52208,7 @@ break A}s=l
 break A}r=j===B.pX
 q=j===B.pV||j===B.pW
 p=t.p
-o=A.a([A.a4("Anagramma 0.9.0 ("+B.c.om("20261129.f125ed8",".","\xb7")+")",l,l,l,l,l,B.v,l,l,l)],p)
+o=A.a([A.a4("Anagramma 0.9.0 ("+B.c.om("20261129.5a9608f",".","\xb7")+")",l,l,l,l,l,B.v,l,l,l)],p)
 if(s!=null)o.push(A.a4(s,l,l,l,l,l,B.bQ,l,l,l))
 s=A.c2(A.ba(o,B.N,l,B.k,B.l),1)
 o=r?B.o5:B.ki
@@ -52219,7 +52219,7 @@ return A.bk(A.a([s,new A.iW(!0,o,n,m,B.aeM)],p),B.n,l,B.k,B.l)}}
 A.U5.prototype={
 C(a){var s=null,r=A.a([B.a39,B.aV],t.p)
 if($.dm().x.zE("supported"))r.push(B.agW)
-else r.push(A.a4("Anagramma 0.9.0 ("+B.c.om("20261129.f125ed8",".","\xb7")+")",s,s,s,s,s,B.v,s,s,s))
+else r.push(A.a4("Anagramma 0.9.0 ("+B.c.om("20261129.5a9608f",".","\xb7")+")",s,s,s,s,s,B.v,s,s,s))
 r.push(B.aV)
 r.push(A.a4("Word lists from SCOWL by Kevin Atkinson. Definitions from WordNet 3.0, Copyright 2006 by Princeton University.",s,s,s,s,s,B.bQ,s,s,s))
 r.push(B.bC)
@@ -54927,7 +54927,7 @@ try{if(!$.dm().x.zE("supported"))return B.Gx}catch(s){return B.Gx}if(p.cx)return
 if(p.fr)return B.pV
 r=p.dy
 q=r==null
-if(!q&&r!=="20261129.f125ed8")return B.pW
+if(!q&&r!=="20261129.5a9608f")return B.pW
 if(p.fx)return B.Gz
 return q?B.ach:B.Gy},
 arC(){var s,r,q=this,p={}
@@ -57926,7 +57926,7 @@ $1(a){return B.aft},
 $S:290}
 A.xZ.prototype={
 C(a){var s=null,r=A.dp(14),q=A.cO(B.W2,t.G)
-return new A.O6(B.az,B.bd,new A.cX(r,B.mb),new A.bA(B.Kg,new A.al(B.bd,A.ba(A.a([B.aaQ,B.aW,B.aaT,B.dZ,A.cg(A.kM("Not now",s,s,A.ac([B.aK,new A.atL(a),B.ei,new A.atM(a)],t.Ul,t.Nw),48,s,B.Zd,s,new A.eE(q),8,"Switch view","Up","Share and compare"),s,s)],t.p),B.N,s,B.k,B.a7),s),s),B.acE)}}
+return new A.O6(B.az,B.bd,new A.cX(r,B.mb),new A.bA(B.Kg,new A.al(B.bd,A.ba(A.a([B.aaQ,B.aW,B.aaU,B.dZ,A.cg(A.kM("Not now",s,s,A.ac([B.aK,new A.atL(a),B.ei,new A.atM(a)],t.Ul,t.Nw),48,s,B.Zd,s,new A.eE(q),8,"Switch view","Up","Share and compare"),s,s)],t.p),B.N,s,B.k,B.a7),s),s),B.acE)}}
 A.atL.prototype={
 $0(){return A.k0(this.a,!1).xW(!1)},
 $S:0}
@@ -107502,8 +107502,8 @@ B.OC=new A.vt(null,B.ak,null)
 B.tA=new A.eG(1,B.b4,B.OC,null)
 B.bo=new A.hM(600)
 B.c4=new A.v(!0,B.z,null,"EB Garamond",null,null,21,B.bo,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-B.aaU=new A.jm("Run Summary",null,B.c4,null,null,null,null,null,null,null,null)
-B.PR=new A.eG(1,B.b4,B.aaU,null)
+B.aaT=new A.jm("Run Summary",null,B.c4,null,null,null,null,null,null,null,null)
+B.PR=new A.eG(1,B.b4,B.aaT,null)
 B.PS=new A.vH(null,null,null,null,null,null,null,null,null,null,null,null,null)
 B.jV=new A.m7(!1,!1,!1,!1)
 B.jW=new A.m7(!1,!1,!1,!0)
@@ -110414,7 +110414,7 @@ B.aaO=new A.ed(B.a8z,B.a7u,B.a8A,B.a92,B.a7a,B.a7i,B.a7P,B.a8X,B.a80,B.a9o,B.a6D
 B.a9x=new A.v(!0,null,null,"Inter",null,null,12,B.ac,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
 B.aaP=new A.ed(null,null,B.G7,null,B.G6,null,B.c4,B.cu,B.aJ,B.v,B.v,B.bQ,B.iM,B.a9x,B.aJ)
 B.aaQ=new A.jm("See how you compare",null,B.c4,null,null,null,null,null,null,null,null)
-B.aaT=new A.jm("To compare your runs with everyone else\u2019s, you need to share your own statistics. They are anonymous: no name, no account. You can switch this off at any time in Settings, which also deletes what has not been sent.",null,B.v,null,null,null,null,null,null,null,null)
+B.aaU=new A.jm("To compare your runs with everyone else\u2019s, you need to share your own statistics. They are pseudonymous: no name or account, only a random identifier. You can switch this off at any time in Settings, which also deletes what has not been sent.",null,B.v,null,null,null,null,null,null,null,null)
 B.adz=new A.M("moreRoomHeading",t.O)
 B.aaV=new A.jm("More room needed",null,B.c4,B.W,null,null,null,null,null,null,B.adz)
 B.ahx=new A.apM(0,"system")
