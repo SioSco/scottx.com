@@ -1,10 +1,10 @@
 {
- "buildId": "20261129.5a9608f",
+ "buildId": "20261213.7b8b0e9",
  "files": [
   {
    "path": ".last_build_id",
    "size": 32,
-   "sha256": "141b07f7fd332a6cdbca29c51814890f21651b43bbe7fd4762b7fee873f25ce9"
+   "sha256": "54021f332f7daf09dbf8cae2050ebe4fe1b59da9bc72a1af934855b2f9a6d249"
   },
   {
    "path": "assets/AssetManifest.bin",
@@ -1089,7 +1089,7 @@
   {
    "path": "flutter_bootstrap.js",
    "size": 14551,
-   "sha256": "5ee012235b1283c38012cc6321957bafeb83bd5a07dc32d13303dbbafa3e1822"
+   "sha256": "a70dd22a462a86d507d265f6ef58971b37b2b44f085f621056939edbb640f172"
   },
   {
    "path": "icons/Icon-192.png",
@@ -1123,8 +1123,8 @@
   },
   {
    "path": "main.dart.js",
-   "size": 3141532,
-   "sha256": "afaaf4a5bb9e13ca830dd1159a5b6a85a721c532a4abca386397eed4df865383"
+   "size": 3142327,
+   "sha256": "e8bf82c0e2e36dd2e757f5d0e07ae9325e1e3208120d20c23de603b78d5d723f"
   },
   {
    "path": "main.dart.mjs",
@@ -1133,8 +1133,8 @@
   },
   {
    "path": "main.dart.wasm",
-   "size": 2744903,
-   "sha256": "a09511ba5e9320b91a21a5220e68ad913b22b37b7f85902b3cce110b2b5e40a4"
+   "size": 2745736,
+   "sha256": "cfa08d50fa9c2983a227b464371f8b4a4c3877aa6603995757568bb9ab9c61c2"
   },
   {
    "path": "manifest.json",
@@ -1144,7 +1144,7 @@
   {
    "path": "sw_register.js",
    "size": 4049,
-   "sha256": "f21ca5c370c1c11b7a79dc914e0e5d8317228cc4178cd63a38691dcd7d9f903c"
+   "sha256": "07a3e6c96eb2e4cd21684babc1f93a4489f54c331b7efdd101b0654ce395772e"
   }
  ]
 }

@@ -24,7 +24,7 @@
 // build keeps the token, and sw_register.js then does not register this
 // worker at all.
 
-const BUILD_ID = '20261129.5a9608f';
+const BUILD_ID = '20261213.7b8b0e9';
 const PREFIX = 'anagramma-offline-';
 const CACHE = PREFIX + BUILD_ID;
 const MANIFEST = 'offline-manifest.json';
@@ -35,6 +35,15 @@ const FETCH_TIMEOUT_MS = 30000;
 const ALWAYS_NETWORK = ['version.json', MANIFEST, 'anagramma_sw.js'];
 
 const scopeUrl = (path) => new URL(path, self.registration.scope).href;
+
+// Only the game's own page is answered with the stored app shell. Other pages
+// in the scope (the privacy policy) are separate pages: they go to the
+// network, or the player would see the game where the page should be.
+function isAppPage(url) {
+  const { pathname } = new URL(url);
+  const root = new URL(self.registration.scope).pathname;
+  return pathname === root || pathname === root + 'index.html';
+}
 
 function fetchWithTimeout(url, options, ms) {
   const controller = new AbortController();
@@ -131,7 +140,7 @@ async function serve(request) {
   // The word-list URLs carry ?v=<build id>; the stored copy has no query.
   const hit = await cache.match(request, { ignoreSearch: true });
   if (hit) return hit;
-  if (request.mode === 'navigate') {
+  if (request.mode === 'navigate' && isAppPage(request.url)) {
     const page = await cache.match(scopeUrl('index.html'));
     if (page) return page;
   }
