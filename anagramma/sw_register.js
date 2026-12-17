@@ -12,7 +12,7 @@
 // BUILD_ID is stamped at deploy time (tools/stamp_offline_build.py). A local
 // build keeps the token and registers nothing.
 (function () {
-  var buildId = "20261217.bb66b73";
+  var buildId = "20261218.0534593";
   var state = (window.anagrammaUpdate = {
     ready: false,
     apply: function () {},
